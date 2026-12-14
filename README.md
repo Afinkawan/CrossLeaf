@@ -2,7 +2,7 @@
 
 ![CrossLeaf logo](branding/CrossLeaf-logo.png)
 
-**CrossLeaf is a deliberately personal, vibe-coded firmware for one Xteink X4 reader.** It was built iteratively with AI coding assistance around one person's specific likes and dislikes: keep the reading experience and useful everyday tools, remove menu clutter, and make the remaining choices behave exactly as requested. It is not intended to be a universal configuration or a feature-for-feature replacement for CrossPoint.
+**CrossLeaf is a deliberately personal, vibe-coded fork of CrossPoint firmware for one Xteink X4 reader.** It was built iteratively with AI coding assistance around one person's specific likes and dislikes: keep the reading experience and useful everyday tools, remove menu clutter, and make the remaining choices behave exactly as requested. It is not intended to be a universal configuration or a feature-for-feature replacement for CrossPoint.
 
 **NOTE: This is for the original version Xteink X4, not the X4 Classic. I have no idea if it will work on that.**
 
